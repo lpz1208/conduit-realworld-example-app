@@ -1,0 +1,22 @@
+.article-stats {
+  display: flex;
+  align-items: center;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  color: #999;
+  font-size: 0.875rem;
+}
+
+.article-stats-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.article-stats-item i {
+  font-size: 1rem;
+}
+
+.article-stats-divider {
+  margin: 0 0.5rem;
+}
